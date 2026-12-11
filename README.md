@@ -13,7 +13,7 @@
 🔔 Push Notifications 
 🎁 Daily Rewards
 🎯 Leaderboard & Ranking
-🎰 Spin History & Rewards Logs
+🎰 Spin History & Rewards Log
 
 
 ## 🛠️ Tech Stack
